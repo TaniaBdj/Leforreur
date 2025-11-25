@@ -1,0 +1,95 @@
+html {
+    box-sizing: border-box;
+    
+    
+}
+*{
+    cursor:  url('../assets/images/Cursor.png'), pointer;
+
+
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url('../assets/images/3d.jpg');
+    background-size: cover;         
+    background-position: center;   
+     background-repeat: no-repeat;   
+
+    /* Transparence */
+    opacity: 1;                   
+    background-attachment: fixed;   
+
+}
+    
+main {
+    flex: 1;
+}
+/* Menu centré au milieu de la page */
+.menu {
+    display: flex;
+    flex-direction: column;  /* empile les boutons verticalement */
+    align-items: center;     /* centre horizontalement */
+    justify-content: center; /* centre verticalement */
+    gap: 25px;               /* espace entre les boutons */
+    position: fixed;          
+    top: 50%;                
+    left: 50%;                
+    transform: translate(-50%, -50%); /* centre exact de la page */
+    z-index: 20;              
+}
+
+/* Boutons plus grands */
+.medieval-button {
+    width: 250px;  /* tous les boutons auront exactement la même largeur */
+    padding: 20px 0; /* ajuste le padding vertical seulement */
+    font-size: 22px;
+    background-color: #795649;
+    color: #f4e5c3;
+    border: 2px solid #c0a080;
+    font-family: 'Goudy Bookletter 1911', serif;
+    text-shadow: 1px 1px 0px #a67c52;
+    box-shadow: 2px 2px 0px #a67c52;
+    border-radius: 6px;
+    cursor: url('../assets/images/Cursor.png'), pointer;
+    transition: all 0.3s ease;
+}
+
+.medieval-button:hover {
+    background-color: #8a6e2f;
+    box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+.medieval-button:active {
+    box-shadow: inset 1px 1px 2px 0px rgba(0, 0, 0, 0.5);
+}
+
+img {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    max-width: 400px; /* Change de 0.9rempx à 400px */
+}
+
+
+.logo img {
+    position: static;     /* ou enlever 'position' pour hériter normalement */
+    display: block;       /* transforme l'image en bloc */
+    margin: 0 auto;       /* centre horizontalement */
+    max-width: 200px;     /* ajuste la taille du logo si nécessaire */
+}
+ h2  {
+    color : #f2e8cf;
+    text-align: center;
+
+
+}

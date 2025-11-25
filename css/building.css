@@ -1,0 +1,59 @@
+html {
+    box-sizing: border-box;
+    
+    
+}
+*{
+    cursor:  url('../assets/images/Cursor.png'), pointer;
+
+
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color:#a67c52;
+   
+
+   
+
+}
+    
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;  /* place le contenu en haut */
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding-top: 40px;           /* petit espace du haut (modifiable) */
+}
+
+
+#danny {
+    max-width: 500px;   /* tu peux changer la taille */
+    height: auto;
+    display: block;
+    margin-bottom: 2rem; /* petit espace entre l’image et le h1 */
+}
+
+.logo img {
+    position: static;     /* ou enlever 'position' pour hériter normalement */
+    display: block;       /* transforme l'image en bloc */
+    margin: 0 auto;       /* centre horizontalement */
+    max-width: 200px;     /* ajuste la taille du logo si nécessaire */
+}
+ h1  {
+    color : #f2e8cf;
+    text-align: center;
+
+
+}

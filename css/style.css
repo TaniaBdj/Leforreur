@@ -15,19 +15,36 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    background-image: url('../assets/images/background.jpg');
+    background-size: cover;         
+    background-position: center;   
+     background-repeat: no-repeat;   
+ 
+    /* Transparence */
+    opacity: 1;                   
+    background-attachment: fixed;   
+
 }
     
 main {
     flex: 1;
+    display: flex;
+  
+  align-items: center;
+  justify-content: center;
 }
 
 
-header , footer {
-    background-color:#bc4749;
+/* header  {
+    margin:20px;
+
+
+} */
+*{
+    cursor:  url('../assets/images/Cursor.png'), pointer;
 
 
 }
-
 h1 , h2  {
     color : #f2e8cf;
     text-align: center;
@@ -42,45 +59,264 @@ p{
 
 }
 
-.square{
+/* Conteneur global */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 650px;
+  margin-left: 200px ;
+  padding: 3rem;
+}
 
-    background-color:#386641;
-    width: 600px;
-    height: 600px;
-    position: absolute;
-  top: 50%;
+/* Le square */
+.square {
+  background-color: #386641;
+  width: 600px;
+  height : 600px;
+  aspect-ratio: 1 / 1;   
+  border-radius: 2rem;
+  box-shadow: 0 0 20px #6a994e;
+  position: relative;
+}
+
+/* Zone des deux boutons */
+.buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1rem;
+  margin-left : 4rem ; 
+}
+
+/* Bouton icône */
+.icon-btn {
+  flex: 1;
+  max-width: 80px;
+
+  color: #386641;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px #6a994e;
+  background-color: #a7c957;
+  border: none;
+  height: 50px;
+}
+
+/* Bouton "END" */
+.buttonend {
+  flex: 2;
+  max-width: 200px;
+  height: 50px;
+  color: #386641;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px #6a994e;
+  background-color: #a7c957;
+  border: none;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 480px) {
+  .icon-btn, .buttonend {
+    height: 45px;
+    font-size: 0.9rem;
+  }
+}
+
+header .material-symbols-outlined {
+  font-size: 32px;
+  cursor: pointer;
+  margin-left: 1rem;
+  color :#386641 ;
+}
+header {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  position: relative;  
+}
+
+.header-icons {
+  margin-left: auto; /* pousse les icônes complètement à droite */
+  display: flex;
+  gap: 1rem; 
+         /* espace entre les icônes */
+}
+
+header h1 {
+  position: absolute;           /* on sort le titre du flux normal */
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 2rem;
+}
 
+.menu {
+  background-color: #bc4749;
+  flex: 1;                  /* prend moins de place que le square */
+  border-radius: 2rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+box-shadow: 0 0 15px #6a994e;
+
+}
+.game-main {
+  display: flex;
+  gap: 1rem;              /* espace entre square et menu */
+  justify-content: center; /* centre horizontalement */
+  align-items: center;    
+  width: 100%;
+}
+.menu {
+  background-color: #780000; /* fond légèrement transparent */
+  border: 2px solid #a7c957;
+  border-radius: 1rem;
+  padding: 1rem;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 0 15px #6a994e;
+  font-family: 'Arial', sans-serif;
+  color: #ffffff;
+}
+
+/* Titres / texte du menu */
+.menu p {
+    display: flex;
+  align-items: center; /* aligne verticalement texte + cœurs */
+  gap: 0.2rem;         /* espace entre les cœurs */
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+ /* espace entre icône et valeur */
+}
+
+/* Icônes Or / Diamant / Cœurs */
+.menu .icon {
+  width: 28px;
+  height: 28px;
+  margin-right: 0.3rem;
+  transition: transform 0.2s;
+}
+
+/* Animation “bounce” quand on récupère un objet */
+
+/* Vies */
+.menu p.vies {
+    display: flex;
+    align-items: center;   /* aligne le texte et les cœurs verticalement */
+    gap: 0.3rem;           /* espace entre les cœurs */
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+.menu .heart {
+    display: inline-flex;  /* transforme le span en flex pour mieux centrer l’emoji */
+    align-items: center;   /* centre l’emoji verticalement */
+    justify-content: center;
+    font-size: 1.5rem;    /* taille des cœurs */
+    line-height: 1;        /* évite un décalage vertical */
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .menu {
+    width: 150px;
+    padding: 0.5rem;
+  }
+
+  .menu p {
+    font-size: 0.9rem;
+  }
+
+  .menu .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .menu .heart {
+    width: 28px;
+    height: 28px;
+  }
 }
 .buttonsection{
-  position: absolute;
-  top: 79%;
-  left: 21%;
+  margin-top: 1rem;
+  margin-right : 11rem ; 
+}
+.tile {
+    position: relative;
+}
+
+.tile img.bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.tile img.content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centre horizontalement tout le contenu */
+    position: relative;      /* pour positionner les icônes à droite */
+    padding: 1rem;
+}
+
+/* Pour pousser les icônes à droite sans affecter le logo */
+.header-icons {
+    position: absolute;
+    right: 0.5rem;
+    top : 0 ;  /* ou la marge que tu veux */
+    padding : .5rem ;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Centrer le logo */
+.logo {
+    display: flex;
+    justify-content: center;
+    flex: 1;   /* permet au logo de rester centré même si d’autres éléments existent */
+}
+
+.logo img {
+    max-width: 200px;
+    height: auto;
+    display: block;
 
 }
-.icon-btn{
-
-     color : #386641;
-  border-radius: 0.5rem;
-  box-shadow: 0 0 15px #6a994e;
-  background-color:#a7c957;
-  border: none ;
-     height : 50px;
-     width: 50px;
-
-
+#gameOverScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;                 /* invisible par défaut */
+    pointer-events: none;       /* clique désactivé */
+    transition: opacity 0.5s;   /* fade-in fade-out */
 }
-.buttonend{
 
- position: absolute;
- top: 79%;
- left: 68%;
-  width : 115px;
-  height : 50px;
-  color : #386641;
-  border-radius: 0.5rem;
-  box-shadow: 0 0 15px #6a994e;
-  background-color:#a7c957;
-  border: none ;
+#gameOverScreen.show {
+    opacity: 1;
 }
+.hidden {
+    display: none;
+}
+
