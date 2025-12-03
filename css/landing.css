@@ -23,9 +23,7 @@ body {
     background-image: url('../assets/images/3d.jpg');
     background-size: cover;         
     background-position: center;   
-     background-repeat: no-repeat;   
-
-    /* Transparence */
+    background-repeat: no-repeat;   
     opacity: 1;                   
     background-attachment: fixed;   
 
@@ -34,24 +32,24 @@ body {
 main {
     flex: 1;
 }
-/* Menu centré au milieu de la page */
+
 .menu {
     display: flex;
-    flex-direction: column;  /* empile les boutons verticalement */
-    align-items: center;     /* centre horizontalement */
-    justify-content: center; /* centre verticalement */
-    gap: 25px;               /* espace entre les boutons */
+    flex-direction: column;  
+    align-items: center;    
+    justify-content: center; 
+    gap: 25px;               
     position: fixed;          
     top: 50%;                
     left: 50%;                
-    transform: translate(-50%, -50%); /* centre exact de la page */
+    transform: translate(-50%, -50%); 
     z-index: 20;              
 }
 
-/* Boutons plus grands */
+
 .medieval-button {
-    width: 250px;  /* tous les boutons auront exactement la même largeur */
-    padding: 20px 0; /* ajuste le padding vertical seulement */
+    width: 250px;  
+    padding: 20px 0; 
     font-size: 22px;
     background-color: #795649;
     color: #f4e5c3;
@@ -77,15 +75,16 @@ img {
     position: fixed;
     bottom: 0;
     right: 0;
-    max-width: 400px; /* Change de 0.9rempx à 400px */
+    max-width: 400px; 
 }
 
 
 .logo img {
-    position: static;     /* ou enlever 'position' pour hériter normalement */
-    display: block;       /* transforme l'image en bloc */
-    margin: 0 auto;       /* centre horizontalement */
-    max-width: 200px;     /* ajuste la taille du logo si nécessaire */
+    position: static;     
+    display: block;       
+    margin: 0 auto;       
+    max-width: 200px;     
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4));
 }
  h2  {
     color : #f2e8cf;

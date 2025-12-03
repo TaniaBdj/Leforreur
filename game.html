@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Forreur</title>
+
+    <!-- Google Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="/index.html">
+                <img src="/assets/images/logo.png" alt="le forreur logo">
+            </a>
+        </div>
+
+        <!-- MENU STATS -->
+        <div class="menu-stats">
+            <div class="stat-item">
+                <span class="stat-label">Score:</span>
+                <span id="score" class="stat-value">0</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="assets/images/gold.png" alt="Or" class="stat-icon">
+                <span id="gold" class="stat-value">0</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="assets/images/diamond.png" alt="Diamant" class="stat-icon">
+                <span id="diamond" class="stat-value">0</span>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-label">Vies:</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+            </div>
+
+            <div class="stat-item timer-item">
+                <span class="material-symbols-outlined">schedule</span>
+                <span id="timer" class="stat-value">60</span>s
+            </div>
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="header-controls">
+            <span id="music-on" class="material-symbols-outlined control-icon">music_note</span>
+            <span id="music-off" class="material-symbols-outlined control-icon">music_off</span>
+            <a href="index.html">
+                <span class="material-symbols-outlined control-icon">exit_to_app</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- AUDIO -->
+    <audio id="gameover-sound">
+        <source src="assets/sounds/gameover.mp3" type="audio/mpeg">
+    </audio>
+    <audio autoplay loop id="bg-music">
+        <source src="/assets/sounds/sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MAIN -->
+    <main>  
+        <div class="game-container">
+            <!-- Grille de jeu -->
+            <div class="square"></div>
+
+            <!-- Boutons de controle -->
+            <div class="buttonsection">
+                <button class="icon-btn">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+                <button class="icon-btn">
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+                <button class="icon-btn">
+                    <span class="material-symbols-outlined">arrow_downward</span>
+                </button>
+            </div>
+        </div> 
+    </main>
+
+    <!-- FOOTER -->
+    <footer>    
+        <h2>&copy; Collège La Cité 2025</h2>  
+    </footer>
+
+    <!-- GAME OVER SCREEN -->
+    <div id="gameOverScreen" class="hidden">
+        <div class="tenor-gif-embed"
+             data-postid="11116838657970635580"
+             data-share-method="host"
+             data-aspect-ratio="1.76596"
+             data-width="100%">
+        </div>
+        <script async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <script src="/js/grid.js" defer></script>
+    <script src="/js/player.js" defer ></script>
+    <script src="/js/game.js" defer ></script>
+
+</body>
+</html>

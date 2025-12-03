@@ -25,7 +25,6 @@ body {
     background-position: center;   
      background-repeat: no-repeat;   
 
-    /* Transparence */
     opacity: 1;                   
     background-attachment: fixed;   
 
@@ -47,26 +46,26 @@ main {
     cursor: url('../assets/images/Cursor.png'), pointer;
     transition: all 0.3s ease;
      position: fixed;
-    bottom: 350px; /* Distance du bas */
+    bottom: 350px;
     left: 50%;
-    transform: translateX(-50%); /* Centre horizontalement */
-    z-index: 20; /* Au-dessus des images */
+    transform: translateX(-50%); 
+    z-index: 20; 
   }
   
   .medieval-button:hover {
-    background-color: #8a6e2f; /* A lighter, worn wood color for hover */
-    box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.3); /* A more pronounced shadow for hover */
+    background-color: #8a6e2f;
+    box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.3); 
   }
   
   .medieval-button:active {
     box-shadow: inset 1px 1px 2px 0px rgba(0, 0, 0, 0.5);
    }
-    /* An inset shadow for a pressed effect */
+    
 img {
     position: fixed;
     bottom: 0;
     right: 0;
-    max-width: 400px; /* Change de 0.9rempx à 400px */
+    max-width: 400px; 
 }
 
 #pierrostory {
@@ -163,8 +162,9 @@ img {
 }
 
 .logo img {
-    position: static;     /* ou enlever 'position' pour hériter normalement */
-    display: block;       /* transforme l'image en bloc */
-    margin: 0 auto;       /* centre horizontalement */
-    max-width: 200px;     /* ajuste la taille du logo si nécessaire */
+    position: static;     
+    display: block;      
+    margin: 0 auto;      
+    max-width: 200px;     
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4));
 }
